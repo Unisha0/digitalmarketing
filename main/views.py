@@ -303,12 +303,16 @@ def terms(request):
 # Members marked "team_only" appear on /team/ but not in the About or Work page line-ups.
 PUBLIC_MEMBERS = [m for m in TEAM_MEMBERS if not m.get("team_only")]
 
-# Team page "Inside our Kathmandu studio" gallery: studio photos only (sets, lights, cameras).
+# Team page studio gallery: studio photos only (sets, lights, cameras).
 # Paths are under static/main/images/.
 STUDIO_GALLERY = [
+    ("own/podcast-set.jpg", "Podcast set under purple light"),
+    ("own/studio-set-crew.jpg", "Framing an interview on set"),
+    ("own/softbox-camera.jpg", "Shooting under a softbox"),
+    ("own/studio-shoot-crew.jpg", "Setting up the lights"),
+    ("own/camera-monitor.jpg", "Camera and monitor rigged"),
     ("own/studio-set-wide.jpg", "Interview set in the studio"),
     ("own/lighting-setup.jpg", "Lighting the set"),
-    ("own/podcast-bts.jpg", "Podcast set, lights on"),
     ("own/studio-set-director.jpg", "Directing talent on set"),
     ("own/monitor-closeup.jpg", "Checking the frame"),
     ("work/bts-7.jpg", "Setting the key light"),

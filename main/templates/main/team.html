@@ -58,28 +58,12 @@
     </div>
 </section>
 
-<!-- Behind the scenes: studio photos only (lights, cameras, sets) -->
+<!-- Studio gallery: sets, lights and cameras (photos shown uncropped) -->
 <section id="studio" class="tm-studio py-16 lg:py-20">
     <div class="content-container">
         <div class="wk-head" data-aos="fade-up">
-            <div>
-                <p class="wk-kicker">Behind the scenes</p>
-                <h2 class="font-display text-3xl md:text-4xl font-semibold text-white">Inside our <span class="gradient-text">Kathmandu studio</span></h2>
-            </div>
-            <p class="text-white/65 max-w-md">Cameras, lights and a team that loves the craft.</p>
-        </div>
-        <div class="tm-bts">
-            <figure class="tm-bts-feature" data-aos="fade-up"><img src="{% static 'main/images/own/podcast-set.jpg' %}" alt="Podcast set under purple studio lighting with the camera monitor in frame" loading="lazy"></figure>
-            <figure data-aos="fade-up" data-aos-delay="60"><img src="{% static 'main/images/own/studio-set-crew.jpg' %}" alt="Crew framing an interview on the studio set" style="object-position:50% 60%" loading="lazy"></figure>
-            <figure data-aos="fade-up" data-aos-delay="120"><img src="{% static 'main/images/own/softbox-camera.jpg' %}" alt="Camera operator shooting under a softbox light" style="object-position:50% 45%" loading="lazy"></figure>
-            <figure data-aos="fade-up" data-aos-delay="180"><img src="{% static 'main/images/own/studio-shoot-crew.jpg' %}" alt="Crew setting up lights for a studio shoot" style="object-position:50% 55%" loading="lazy"></figure>
-            <figure data-aos="fade-up" data-aos-delay="240"><img src="{% static 'main/images/own/camera-monitor.jpg' %}" alt="Camera and monitor rigged for a shoot" style="object-position:50% 40%" loading="lazy"></figure>
-        </div>
-
-        <!-- Studio gallery: sets, lights and cameras -->
-        <div class="tm-sub" data-aos="fade-up">
-            <h3 class="font-display text-2xl md:text-3xl font-semibold text-white">Studio <span class="gradient-text">gallery</span></h3>
-            <p class="text-white/65">Sets, lights and cameras from our shoots.</p>
+            <h2 class="font-display text-3xl md:text-4xl font-semibold text-white">Studio <span class="gradient-text">gallery</span></h2>
+            <p class="text-white/65 max-w-md">Sets, lights and cameras from our Kathmandu studio and shoots.</p>
         </div>
         <div class="tm-gal">
             {% for g in gallery %}<figure><img src="{% static 'main/images/'|add:g.0 %}" alt="{{ g.1 }}" loading="lazy"><figcaption>{{ g.1 }}</figcaption></figure>{% endfor %}
