@@ -8,16 +8,22 @@ from django.views.decorators.http import require_http_methods
 from functools import wraps
 import time
 
-def rate_limit(key_prefix, limit=20, period=60):
+def client_ip(request):
+    # Behind nginx (unix socket) REMOTE_ADDR is empty; nginx sets X-Real-IP to the real
+    # visitor IP (restored from Cloudflare's CF-Connecting-IP).
+    return request.META.get('HTTP_X_REAL_IP') or request.META.get('REMOTE_ADDR', '')
+
+
+def rate_limit(key_prefix, limit=20, period=60, methods=None):
     """
-    Rate limiting decorator that allows X requests per Y seconds
+    Rate limiting decorator that allows X requests per Y seconds (only counting `methods` if given)
     """
     def decorator(view_func):
         @wraps(view_func)
         def _wrapped_view(request, *args, **kwargs):
-            # Behind nginx (unix socket) REMOTE_ADDR is empty; nginx sets X-Real-IP to the real
-            # visitor IP (restored from Cloudflare's CF-Connecting-IP).
-            ip = request.META.get('HTTP_X_REAL_IP') or request.META.get('REMOTE_ADDR', '')
+            if methods and request.method not in methods:
+                return view_func(request, *args, **kwargs)
+            ip = client_ip(request)
             key = f"{key_prefix}:{ip}"
             requests = cache.get(key, [])
             now = time.time()
@@ -57,7 +63,7 @@ from django.core.validators import validate_email
 from django.core.exceptions import ValidationError
 import re
 
-@rate_limit('contact', limit=20, period=60)  # 20 requests per minute
+@rate_limit('contact', limit=5, period=600, methods=('POST',))  # 5 form submissions per 10 minutes per IP
 @require_http_methods(["GET", "POST"])
 def contact(request):
     if request.method == 'POST':
@@ -93,7 +99,7 @@ def contact(request):
                 return redirect('contact')
 
             # Prepare email with IP address for tracking
-            ip_address = request.META.get('REMOTE_ADDR', 'Unknown')
+            ip_address = client_ip(request) or 'Unknown'
             user_agent = request.META.get('HTTP_USER_AGENT', 'Unknown')
             
             full_message = (

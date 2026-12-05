@@ -5,6 +5,7 @@ import subprocess
 from datetime import datetime, timezone
 from pathlib import Path
 
+from django.conf import settings
 from django.contrib.sitemaps import Sitemap
 from django.test import Client
 from django.urls import reverse
@@ -65,11 +66,13 @@ def _images(url):
     seen, out = set(), []
     for m in _IMG.finditer(page):
         src = m.group(1)
-        if not src.startswith('/static/') or any(k in src.lower() for k in _SKIP) or src in seen:
+        cdn = settings.MEDIA_CDN_URL.rstrip('/')
+        own = src.startswith('/static/') or (cdn and src.startswith(cdn + '/'))
+        if not own or any(k in src.lower() for k in _SKIP) or src in seen:
             continue
         seen.add(src)
         alt = _ALT.search(m.group(0))
-        out.append({'loc': SITE + src, 'title': html.unescape(alt.group(1)) if alt and alt.group(1) else ''})
+        out.append({'loc': src if src.startswith('http') else SITE + src,'title': html.unescape(alt.group(1)) if alt and alt.group(1) else ''})
         if len(out) >= 12:
             break
     return out

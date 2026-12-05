@@ -40,6 +40,11 @@ sudo systemctl daemon-reload
 sudo systemctl enable --now gunicorn-trendcrafters
 sudo nginx -t && sudo systemctl reload nginx
 
+# Host firewall: only SSH and web traffic (the AWS security group filters too).
+sudo ufw allow OpenSSH
+sudo ufw allow 'Nginx Full'
+sudo ufw --force enable
+
 echo
 echo "Next (DNS is on Cloudflare): run certbot, then set Cloudflare SSL/TLS mode to Full (strict):"
 echo "  sudo certbot --nginx -d trendcrafters.global -d www.trendcrafters.global"

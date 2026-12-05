@@ -125,10 +125,12 @@ STATIC_ROOT = BASE_DIR / 'staticfiles'
 STORAGES = {
     'default': {'BACKEND': 'django.core.files.storage.FileSystemStorage'},
     'staticfiles': {
-        'BACKEND': 'django.contrib.staticfiles.storage.StaticFilesStorage' if DEBUG
-        else 'whitenoise.storage.CompressedManifestStaticFilesStorage',
+        'BACKEND': 'main.storage.CdnMediaDevStorage' if DEBUG else 'main.storage.CdnMediaStaticStorage',
     },
 }
+# Photos and videos (static/main/images, static/main/videos) live in S3 behind CloudFront.
+# e.g. MEDIA_CDN_URL=https://d1234abcd.cloudfront.net ; empty = serve them from this server.
+MEDIA_CDN_URL = config('MEDIA_CDN_URL', default='')
 
 # -----------------------------------------------------------
 # EMAIL CONFIGURATION

@@ -1,0 +1,982 @@
+{
+"main/images/ab/meeting.jpg": [
+1400,
+933
+],
+"main/images/ab/office-hall.jpg": [
+1400,
+935
+],
+"main/images/ab/team-laptops.jpg": [
+1400,
+933
+],
+"main/images/ab/team-planning.jpg": [
+1400,
+933
+],
+"main/images/ab/team-table.jpg": [
+1400,
+919
+],
+"main/images/br/adobe-dark.jpg": [
+1000,
+667
+],
+"main/images/br/adobe-light.jpg": [
+1000,
+667
+],
+"main/images/br/colour-chart.jpg": [
+1000,
+667
+],
+"main/images/br/designer-imac.jpg": [
+1000,
+667
+],
+"main/images/br/desk-overhead.jpg": [
+1000,
+667
+],
+"main/images/br/idea-bulb.jpg": [
+880,
+1100
+],
+"main/images/br/kit-nexo-blue.jpg": [
+2000,
+1333
+],
+"main/images/br/kit-nexo.jpg": [
+2000,
+1125
+],
+"main/images/br/kit-trendcrafters-dark.jpg": [
+2000,
+1125
+],
+"main/images/br/kit-trendcrafters.jpg": [
+2000,
+1125
+],
+"main/images/br/mingma-audience.jpg": [
+1200,
+676
+],
+"main/images/br/mingma-climb.jpg": [
+1200,
+676
+],
+"main/images/br/mingma-interview.jpg": [
+1200,
+676
+],
+"main/images/br/mingma-ladder.jpg": [
+1200,
+676
+],
+"main/images/br/mingma-poster.jpg": [
+1920,
+1080
+],
+"main/images/br/mingma-summit.jpg": [
+1200,
+676
+],
+"main/images/br/sketch-meeting.jpg": [
+1000,
+667
+],
+"main/images/br/swatches.jpg": [
+880,
+1100
+],
+"main/images/br/tablet-wireframe.jpg": [
+1000,
+667
+],
+"main/images/br/team-table.jpg": [
+1000,
+667
+],
+"main/images/br/typography-a.jpg": [
+733,
+1100
+],
+"main/images/br/typography-hands.jpg": [
+880,
+1100
+],
+"main/images/br/ui-imac.jpg": [
+1000,
+681
+],
+"main/images/br/wireframes-watercolor.jpg": [
+1000,
+667
+],
+"main/images/dm/analytics-dark.jpg": [
+1200,
+800
+],
+"main/images/dm/analytics-dashboard.jpg": [
+1600,
+1140
+],
+"main/images/dm/analytics-laptop.jpg": [
+1200,
+855
+],
+"main/images/dm/cafe-team.jpg": [
+1000,
+667
+],
+"main/images/dm/desk-laptop.jpg": [
+1000,
+667
+],
+"main/images/dm/facebook-phone.jpg": [
+1200,
+797
+],
+"main/images/dm/highfive.jpg": [
+1000,
+667
+],
+"main/images/dm/iphone-apps.jpg": [
+1000,
+667
+],
+"main/images/dm/laptop-phone.jpg": [
+1000,
+667
+],
+"main/images/dm/man-laptop.jpg": [
+1000,
+667
+],
+"main/images/dm/meeting-room.jpg": [
+1000,
+667
+],
+"main/images/dm/meeting-whiteboard.jpg": [
+1000,
+750
+],
+"main/images/dm/office-presentation.jpg": [
+1000,
+562
+],
+"main/images/dm/open-office.jpg": [
+1000,
+667
+],
+"main/images/dm/own/bts-studio.jpg": [
+869,
+1000
+],
+"main/images/dm/own/camera-monitor.jpg": [
+655,
+1000
+],
+"main/images/dm/own/camera-rig.jpg": [
+731,
+1000
+],
+"main/images/dm/own/community-team.jpg": [
+695,
+1200
+],
+"main/images/dm/own/hd-bts-shoot.jpg": [
+1200,
+1600
+],
+"main/images/dm/own/hd-ceo-cabin.jpg": [
+1200,
+1600
+],
+"main/images/dm/own/hd-editing-suite.jpg": [
+1200,
+1600
+],
+"main/images/dm/own/hd-editors.jpg": [
+1200,
+1600
+],
+"main/images/dm/own/hd-instagram.jpg": [
+814,
+1086
+],
+"main/images/dm/own/hd-marketing-head.jpg": [
+1200,
+1600
+],
+"main/images/dm/own/hd-office.jpg": [
+1200,
+1600
+],
+"main/images/dm/own/office-desks.jpg": [
+586,
+1000
+],
+"main/images/dm/own/outdoor-shoot.jpg": [
+612,
+1000
+],
+"main/images/dm/own/product-shoot.jpg": [
+804,
+1000
+],
+"main/images/dm/own/team-meeting.jpg": [
+948,
+1000
+],
+"main/images/dm/pair-laptop.jpg": [
+1000,
+667
+],
+"main/images/dm/phone-city.jpg": [
+1000,
+667
+],
+"main/images/dm/seo-analytics.jpg": [
+1600,
+1067
+],
+"main/images/dm/social-folder.jpg": [
+1000,
+667
+],
+"main/images/dm/social-icons.jpg": [
+1200,
+900
+],
+"main/images/dm/social-media-letters.jpg": [
+1200,
+900
+],
+"main/images/dm/team-laptop.jpg": [
+1200,
+800
+],
+"main/images/dm/topdown-team.jpg": [
+1000,
+667
+],
+"main/images/exciteddd.png": [
+2500,
+2500
+],
+"main/images/favicon.png": [
+1024,
+1024
+],
+"main/images/home/branding-team-table.jpg": [
+666,
+1000
+],
+"main/images/home/branding.jpg": [
+934,
+1400
+],
+"main/images/home/bts-camera.jpg": [
+872,
+1280
+],
+"main/images/home/bts-shoot.jpg": [
+818,
+1280
+],
+"main/images/home/bts-video-poster.jpg": [
+540,
+960
+],
+"main/images/home/client-cnc.jpg": [
+1400,
+1400
+],
+"main/images/home/client-sasurali.png": [
+225,
+225
+],
+"main/images/home/contact-map.jpg": [
+1400,
+933
+],
+"main/images/home/content-creator.jpg": [
+933,
+1400
+],
+"main/images/home/cta-bg.jpg": [
+2170,
+725
+],
+"main/images/home/digital-marketing-team.jpg": [
+871,
+1000
+],
+"main/images/home/digital-marketing.jpg": [
+1400,
+933
+],
+"main/images/home/education.jpg": [
+933,
+1400
+],
+"main/images/home/excited.png": [
+800,
+800
+],
+"main/images/home/hero-desk.jpg": [
+1100,
+733
+],
+"main/images/home/hero-landing.jpg": [
+1400,
+933
+],
+"main/images/home/hero-penguin-studio-800.jpg": [
+800,
+800
+],
+"main/images/home/hero-penguin-studio.jpg": [
+1254,
+1254
+],
+"main/images/home/hero-penguin-wide-960.jpg": [
+960,
+540
+],
+"main/images/home/hero-penguin-wide.jpg": [
+1672,
+941
+],
+"main/images/home/hero-product.jpg": [
+900,
+1100
+],
+"main/images/home/hero-video.jpg": [
+900,
+1100
+],
+"main/images/home/hospitality.jpg": [
+1050,
+1400
+],
+"main/images/home/industry-creators.jpg": [
+568,
+1000
+],
+"main/images/home/industry-education.jpg": [
+600,
+900
+],
+"main/images/home/industry-hospitality.jpg": [
+758,
+1000
+],
+"main/images/home/industry-lifestyle.jpg": [
+750,
+1000
+],
+"main/images/home/industry-manufacturing.jpg": [
+562,
+900
+],
+"main/images/home/industry-tech.jpg": [
+1100,
+733
+],
+"main/images/home/it-solutions.jpg": [
+1400,
+934
+],
+"main/images/home/manufacturing.jpg": [
+1400,
+788
+],
+"main/images/home/nexo-showcase.jpg": [
+1342,
+986
+],
+"main/images/home/our-story.jpg": [
+1100,
+840
+],
+"main/images/home/partner-changan.jpg": [
+1400,
+1400
+],
+"main/images/home/partner-isp.jpg": [
+960,
+960
+],
+"main/images/home/partner-piec.jpg": [
+1400,
+1400
+],
+"main/images/home/production.jpg": [
+934,
+1400
+],
+"main/images/home/reel-brand-film-poster.jpg": [
+720,
+1280
+],
+"main/images/home/reel-cnc-poster.jpg": [
+720,
+576
+],
+"main/images/home/reel-ford-poster.jpg": [
+576,
+1024
+],
+"main/images/home/reel-wildfire-poster.jpg": [
+720,
+1280
+],
+"main/images/home/retail.jpg": [
+1400,
+933
+],
+"main/images/home/team-founder.jpg": [
+1400,
+1292
+],
+"main/images/home/webdev.jpg": [
+1400,
+933
+],
+"main/images/it/circuit.jpg": [
+1400,
+933
+],
+"main/images/it/code-dark.jpg": [
+1400,
+935
+],
+"main/images/it/code-laptop.jpg": [
+1400,
+933
+],
+"main/images/it/code-plant.jpg": [
+1400,
+788
+],
+"main/images/it/hands-laptop.jpg": [
+1400,
+933
+],
+"main/images/it/laptop-code.jpg": [
+1400,
+933
+],
+"main/images/it/network.jpg": [
+1400,
+933
+],
+"main/images/it/servers.jpg": [
+1400,
+786
+],
+"main/images/it/team-planning.jpg": [
+1400,
+933
+],
+"main/images/it/wireframe.jpg": [
+1400,
+933
+],
+"main/images/logo.png": [
+1536,
+1536
+],
+"main/images/logo_footer.png": [
+600,
+353
+],
+"main/images/logo_source.png": [
+1024,
+1024
+],
+"main/images/logo_transparent.png": [
+1024,
+1024
+],
+"main/images/logo_transparent_black.png": [
+2082,
+2082
+],
+"main/images/logos/bloom-nepal.jpg": [
+960,
+958
+],
+"main/images/logos/burleigh-cafe.jpg": [
+1186,
+471
+],
+"main/images/logos/cross-border.jpg": [
+960,
+960
+],
+"main/images/logos/ford-nepal.png": [
+107,
+44
+],
+"main/images/logos/himalayan-java.png": [
+283,
+135
+],
+"main/images/logos/hotel-black-diamond.jpg": [
+100,
+100
+],
+"main/images/logos/janakpur-bolts.jpg": [
+480,
+480
+],
+"main/images/logos/kathmandu-youth-conclave.png": [
+394,
+394
+],
+"main/images/logos/keyansh-fabrication.jpg": [
+1080,
+1080
+],
+"main/images/logos/mediquest-diagnostic.jpg": [
+480,
+209
+],
+"main/images/logos/mount-everest-distillery.png": [
+512,
+328
+],
+"main/images/logos/newmew.jpg": [
+1005,
+1005
+],
+"main/images/logos/nexo-migration.png": [
+521,
+162
+],
+"main/images/logos/premium-books-and-taxes.jpg": [
+310,
+310
+],
+"main/images/logos/queensford-college.jpg": [
+480,
+480
+],
+"main/images/logos/ronb.jpg": [
+400,
+400
+],
+"main/images/logos/self-edu.jpg": [
+1280,
+1280
+],
+"main/images/logos/ssw-training-centre.jpg": [
+480,
+297
+],
+"main/images/logos/ssw.png": [
+200,
+200
+],
+"main/images/logos/success-education.png": [
+512,
+512
+],
+"main/images/logos/success-home-loans.jpg": [
+100,
+100
+],
+"main/images/logos/threads-n-trends.png": [
+505,
+507
+],
+"main/images/logos/ullens-school.jpg": [
+100,
+100
+],
+"main/images/logos/vermi.jpg": [
+100,
+100
+],
+"main/images/og-image.png": [
+1200,
+630
+],
+"main/images/own/award.jpg": [
+810,
+1400
+],
+"main/images/own/bts/gimbal-signing.jpg": [
+540,
+960
+],
+"main/images/own/bts/lighting-setup.jpg": [
+540,
+960
+],
+"main/images/own/bts/mediquest-rig.jpg": [
+540,
+960
+],
+"main/images/own/bts/office-interview.jpg": [
+540,
+960
+],
+"main/images/own/bts/podcast-set.jpg": [
+540,
+960
+],
+"main/images/own/bts/presenter.jpg": [
+540,
+960
+],
+"main/images/own/bts/studio-set.jpg": [
+540,
+960
+],
+"main/images/own/bts/studio-softbox.jpg": [
+540,
+960
+],
+"main/images/own/bts/team-planning.jpg": [
+540,
+960
+],
+"main/images/own/bw-office-shoot.jpg": [
+894,
+1400
+],
+"main/images/own/camera-monitor.jpg": [
+954,
+1400
+],
+"main/images/own/camera-operator.jpg": [
+788,
+1400
+],
+"main/images/own/ceo-cabin-saksham.jpg": [
+1050,
+1400
+],
+"main/images/own/dm/bw-office-shoot.jpg": [
+818,
+1280
+],
+"main/images/own/dm/office-desk.jpg": [
+1050,
+1400
+],
+"main/images/own/dm/podcast-camera.jpg": [
+896,
+1400
+],
+"main/images/own/dm/podcast-set.jpg": [
+1064,
+1012
+],
+"main/images/own/dm/studio-interview.jpg": [
+1064,
+1282
+],
+"main/images/own/dm/team-laptops.jpg": [
+982,
+880
+],
+"main/images/own/dm/tiktok-hook.jpg": [
+854,
+1400
+],
+"main/images/own/dm/tiktok-result.jpg": [
+726,
+1400
+],
+"main/images/own/editing-room-2.jpg": [
+1050,
+1400
+],
+"main/images/own/editing-room.jpg": [
+1050,
+1400
+],
+"main/images/own/food-shoot.jpg": [
+788,
+1400
+],
+"main/images/own/gimbal-camera-closeup.jpg": [
+877,
+1200
+],
+"main/images/own/gimbal-signing.jpg": [
+788,
+1400
+],
+"main/images/own/instagram-phone.jpg": [
+1049,
+1400
+],
+"main/images/own/kyc-stage.jpg": [
+1050,
+1400
+],
+"main/images/own/lighting-setup.jpg": [
+788,
+1400
+],
+"main/images/own/mediquest-rig.jpg": [
+788,
+1400
+],
+"main/images/own/mediquest-shoot.jpg": [
+788,
+1400
+],
+"main/images/own/monitor-closeup.jpg": [
+788,
+1400
+],
+"main/images/own/office-desk.jpg": [
+1050,
+1400
+],
+"main/images/own/office-interview-shoot.jpg": [
+788,
+1400
+],
+"main/images/own/podcast-bts.jpg": [
+788,
+1400
+],
+"main/images/own/podcast-set.jpg": [
+895,
+1400
+],
+"main/images/own/presenter-shoot.jpg": [
+788,
+1400
+],
+"main/images/own/softbox-camera.jpg": [
+788,
+1400
+],
+"main/images/own/studio-set-crew.jpg": [
+788,
+1400
+],
+"main/images/own/studio-set-director.jpg": [
+788,
+1400
+],
+"main/images/own/studio-set-wide.jpg": [
+788,
+1400
+],
+"main/images/own/studio-shoot-crew.jpg": [
+1050,
+1400
+],
+"main/images/own/studio-softbox.jpg": [
+788,
+1400
+],
+"main/images/own/team-laptops-meeting.jpg": [
+788,
+1400
+],
+"main/images/own/team-meeting-cafe.jpg": [
+788,
+1400
+],
+"main/images/own/team-planning.jpg": [
+788,
+1400
+],
+"main/images/own/team-topdown.jpg": [
+933,
+1400
+],
+"main/images/own/team-workshop.jpg": [
+788,
+1400
+],
+"main/images/own/token-of-love.jpg": [
+1050,
+1400
+],
+"main/images/pr/camera-flare.jpg": [
+1400,
+933
+],
+"main/images/pr/camera-setup.jpg": [
+1400,
+934
+],
+"main/images/pr/canon.jpg": [
+1400,
+933
+],
+"main/images/pr/desk-camera.jpg": [
+1400,
+935
+],
+"main/images/pr/lens.jpg": [
+1400,
+788
+],
+"main/images/pr/polaroid.jpg": [
+1400,
+933
+],
+"main/images/pr/sony-lenses.jpg": [
+1120,
+1400
+],
+"main/images/pr/studio-lights.jpg": [
+1400,
+787
+],
+"main/images/pr/team-laptops.jpg": [
+1400,
+933
+],
+"main/images/pr/team-planning.jpg": [
+1400,
+933
+],
+"main/images/pr/team-table.jpg": [
+1400,
+919
+],
+"main/images/pr/vintage-camera.jpg": [
+1400,
+1050
+],
+"main/images/studio/bts-studio-shoot.jpg": [
+675,
+900
+],
+"main/images/studio/ceo-cabin.jpg": [
+1050,
+1400
+],
+"main/images/studio/editors-at-work.jpg": [
+675,
+900
+],
+"main/images/studio/kathmandu-studio.jpg": [
+1052,
+894
+],
+"main/images/studio/team-at-work.jpg": [
+1050,
+1400
+],
+"main/images/studio/team-editing.jpg": [
+675,
+900
+],
+"main/images/studio/token-of-appreciation.jpg": [
+810,
+1400
+],
+"main/images/team/devashish-shrestha.jpg": [
+1050,
+1400
+],
+"main/images/team/dipankar-tamrakar.jpg": [
+1050,
+1400
+],
+"main/images/team/divyam-koirala.jpg": [
+787,
+1400
+],
+"main/images/team/jenisha-chaulagain.jpg": [
+1200,
+900
+],
+"main/images/work/bts-1.jpg": [
+720,
+1100
+],
+"main/images/work/bts-2.jpg": [
+804,
+1100
+],
+"main/images/work/bts-3.jpg": [
+673,
+1100
+],
+"main/images/work/bts-4.jpg": [
+1043,
+1100
+],
+"main/images/work/bts-5.jpg": [
+884,
+1100
+],
+"main/images/work/bts-6.jpg": [
+645,
+1100
+],
+"main/images/work/bts-7.jpg": [
+956,
+1100
+],
+"main/images/work/film-sasurali-poster.jpg": [
+1168,
+576
+],
+"main/images/work/poster-changan-nepal-brand-film.jpg": [
+540,
+960
+],
+"main/images/work/poster-himalayan-java-brand-storytelling.jpg": [
+540,
+960
+],
+"main/images/work/poster-international-study-partners-educational-branding.jpg": [
+540,
+960
+],
+"main/images/work/poster-newmew-brand-campaign.jpg": [
+540,
+338
+],
+"main/images/work/poster-piec-brand-campaign.jpg": [
+540,
+856
+],
+"main/images/work/poster-threads-trends-lifestyle-visuals.jpg": [
+540,
+960
+],
+"main/images/work/poster-threads-trends-product-reel.jpg": [
+540,
+960
+],
+"main/images/work/reel-blue-spot-poster.jpg": [
+720,
+1280
+],
+"main/images/work/reel-bts-studio-poster.jpg": [
+720,
+1280
+],
+"main/images/work/reel-mediquest-poster.jpg": [
+720,
+1280
+],
+"main/images/work/reel-whiteline-poster.jpg": [
+720,
+1280
+],
+"main/images/work/web-nexo.jpg": [
+1600,
+1175
+]
+}

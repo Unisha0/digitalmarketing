@@ -83,3 +83,7 @@ db.sqlite3
 # Site media (client photos, logos, videos) is synced to the server with deploy/release.sh
 main/static/main/images/
 main/static/main/videos/
+
+# AWS deploy settings (bucket, CloudFront id, profile) and SSH keys
+deploy/aws.env
+*.pem

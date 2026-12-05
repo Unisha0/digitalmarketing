@@ -9,6 +9,8 @@ import json
 import re
 import struct
 from functools import lru_cache
+from pathlib import Path
+from urllib.parse import unquote
 
 from django.conf import settings
 from django.contrib.staticfiles import finders
@@ -74,12 +76,36 @@ def _read_size(path):
     return None
 
 
+MEDIA_SIZES_FILE = Path(__file__).resolve().parent / 'media_sizes.json'
+
+
+@lru_cache(maxsize=1)
+def _media_sizes():
+    """Image sizes recorded by `manage.py media_sizes`, for photos that live only in S3."""
+    try:
+        return json.loads(MEDIA_SIZES_FILE.read_text())
+    except (OSError, ValueError):
+        return {}
+
+
+def _static_rel(src):
+    """Static-relative path for a /static/ or CloudFront image URL, else None."""
+    cdn = getattr(settings, 'MEDIA_CDN_URL', '').rstrip('/')
+    if src.startswith(settings.STATIC_URL):
+        return src[len(settings.STATIC_URL):]
+    if cdn and src.startswith(cdn + '/'):
+        return unquote(src[len(cdn) + 1:])
+    return None
+
+
 @lru_cache(maxsize=None)
-def _static_size(url_path):
-    rel = url_path[len(settings.STATIC_URL):]
+def _static_size(rel):
     found = finders.find(rel) if settings.DEBUG else None
-    path = found or str(settings.STATIC_ROOT / rel)
-    return _read_size(path)
+    size = _read_size(found or str(settings.STATIC_ROOT / rel))
+    if size:
+        return size
+    known = _media_sizes().get(rel)
+    return tuple(known) if known else None
 
 
 def _add_dimensions(body):
@@ -89,9 +115,10 @@ def _add_dimensions(body):
         if re.search(r'\swidth=', tag, re.I) or re.search(r'\sheight=', tag, re.I):
             return tag
         src = re.search(r'\ssrc="([^"?#]+)', tag)
-        if not src or not src.group(1).startswith(settings.STATIC_URL):
+        rel = _static_rel(src.group(1)) if src else None
+        if not rel:
             return tag
-        size = _static_size(src.group(1))
+        size = _static_size(rel)
         if not size:
             return tag
         end = '/>' if tag.endswith('/>') else '>'
