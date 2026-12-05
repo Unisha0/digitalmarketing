@@ -6,7 +6,7 @@ APP_DIR="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$APP_DIR"
 
 sudo apt-get update
-sudo apt-get install -y python3-venv python3-pip nginx certbot python3-certbot-nginx git
+sudo apt-get install -y python3-venv python3-pip nginx certbot python3-certbot-nginx git ssl-cert
 
 python3 -m venv .venv
 .venv/bin/pip install --upgrade pip
@@ -46,5 +46,5 @@ sudo ufw allow 'Nginx Full'
 sudo ufw --force enable
 
 echo
-echo "Next (DNS is on Cloudflare): run certbot, then set Cloudflare SSL/TLS mode to Full (strict):"
+echo "Next: point Cloudflare DNS here, then: sudo certbot --nginx -d trendcrafters.global -d www.trendcrafters.global"
 echo "  sudo certbot --nginx -d trendcrafters.global -d www.trendcrafters.global"
