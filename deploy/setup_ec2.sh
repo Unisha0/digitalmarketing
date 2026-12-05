@@ -47,4 +47,3 @@ sudo ufw --force enable
 
 echo
 echo "Next: point Cloudflare DNS here, then: sudo certbot --nginx -d trendcrafters.global -d www.trendcrafters.global"
-echo "  sudo certbot --nginx -d trendcrafters.global -d www.trendcrafters.global"
