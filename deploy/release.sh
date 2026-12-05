@@ -17,6 +17,10 @@ git push origin main
 
 if [ -n "${MEDIA_BUCKET:-}" ]; then
   export AWS_PROFILE="${AWS_PROFILE:-trendcrafters}"
+  if ! aws sts get-caller-identity >/dev/null 2>&1; then
+    echo "AWS login expired - approve it in the browser (Side Quest Accepted, then Continue)"
+    aws login --profile "$AWS_PROFILE" || aws login --profile "$AWS_PROFILE" --remote
+  fi
   LOG=$(mktemp)
   # Filenames are not content-hashed, so keep the browser cache to a day and invalidate CloudFront.
   aws s3 sync main/static/main/images/ "s3://$MEDIA_BUCKET/main/images/" --delete --exclude ".DS_Store" \
