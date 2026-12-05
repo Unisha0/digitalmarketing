@@ -48,7 +48,7 @@
                             <label class="block"><span class="cf-label">Name</span><input type="text" name="name" placeholder="Your name" class="cf-input" autocomplete="name" required></label>
                             <label class="block"><span class="cf-label">Email</span><input type="email" name="email" placeholder="you@company.com" class="cf-input" autocomplete="email" required></label>
                         </div>
-                        <label class="block"><span class="cf-label">Phone <em class="normal-case font-normal not-italic text-ink-faint">(optional)</em></span><input type="tel" name="phone" placeholder="98XXXXXXXX" class="cf-input" autocomplete="tel"></label>
+                        <label class="block"><span class="cf-label">Phone</span><input type="tel" name="phone" placeholder="98XXXXXXXX" class="cf-input" autocomplete="tel" inputmode="tel" pattern="[+]?[0-9 \(\)\-]{9,20}" title="Enter a valid phone number, e.g. 98XXXXXXXX or +977 98XXXXXXXX" required></label>
                         <label class="block"><span class="cf-label">What&rsquo;s your business goal?</span><textarea name="message" rows="4" minlength="10" placeholder="e.g. Launch a Meta ads funnel for our next intake, shoot a brand film, or rebuild our website before a campaign..." class="cf-input resize-none" required></textarea></label>
                         <button type="submit" class="btn-logo w-full justify-center text-base">Send message <i class="fas fa-paper-plane text-sm"></i></button>
                         <p class="text-xs text-ink-faint text-center">We only use your details to reply to this enquiry.</p>

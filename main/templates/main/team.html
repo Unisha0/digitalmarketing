@@ -58,55 +58,34 @@
     </div>
 </section>
 
-<!-- Behind the scenes: video + studio photos -->
-<section class="bg-[#F7F3EE] py-14 lg:py-16">
+<!-- Behind the scenes: studio photos only (lights, cameras, sets) -->
+<section id="studio" class="tm-studio py-16 lg:py-20">
     <div class="content-container">
         <div class="wk-head" data-aos="fade-up">
             <div>
-                <p class="wk-kicker wk-kicker-dark">Behind the scenes</p>
-                <h2 class="font-display text-3xl md:text-4xl font-semibold text-ink">Inside our <span class="gradient-text">Kathmandu studio</span></h2>
+                <p class="wk-kicker">Behind the scenes</p>
+                <h2 class="font-display text-3xl md:text-4xl font-semibold text-white">Inside our <span class="gradient-text">Kathmandu studio</span></h2>
             </div>
-            <p class="text-ink-muted max-w-md">Cameras, lights and a team that loves the craft.</p>
+            <p class="text-white/65 max-w-md">Cameras, lights and a team that loves the craft.</p>
         </div>
         <div class="tm-bts">
-            <div class="tm-bts-video" data-aos="fade-up">
-                <video src="{% static 'main/videos/team-behind-the-scenes.mp4' %}" poster="{% static 'main/images/home/bts-video-poster.jpg' %}" muted loop playsinline controls preload="metadata" aria-label="Behind the scenes video of the Trend Crafters team"></video>
-            </div>
-            <figure data-aos="fade-up" data-aos-delay="60"><img src="{% static 'main/images/studio/bts-studio-shoot.jpg' %}" alt="Crew on a studio shoot" loading="lazy"></figure>
-            <figure data-aos="fade-up" data-aos-delay="120"><img src="{% static 'main/images/studio/ceo-cabin.jpg' %}" alt="The CEO's cabin at the Trend Crafters office" style="object-position:50% 75%" loading="lazy"></figure>
-            <figure data-aos="fade-up" data-aos-delay="180"><img src="{% static 'main/images/studio/token-of-appreciation.jpg' %}" alt="Trend Crafters receiving a token of appreciation" style="object-position:50% 40%" loading="lazy"></figure>
-            <figure data-aos="fade-up" data-aos-delay="240"><img src="{% static 'main/images/work/bts-2.jpg' %}" alt="Camera on a gimbal during a shoot" loading="lazy"></figure>
+            <figure class="tm-bts-feature" data-aos="fade-up"><img src="{% static 'main/images/own/podcast-set.jpg' %}" alt="Podcast set under purple studio lighting with the camera monitor in frame" loading="lazy"></figure>
+            <figure data-aos="fade-up" data-aos-delay="60"><img src="{% static 'main/images/own/studio-set-crew.jpg' %}" alt="Crew framing an interview on the studio set" style="object-position:50% 60%" loading="lazy"></figure>
+            <figure data-aos="fade-up" data-aos-delay="120"><img src="{% static 'main/images/own/softbox-camera.jpg' %}" alt="Camera operator shooting under a softbox light" style="object-position:50% 45%" loading="lazy"></figure>
+            <figure data-aos="fade-up" data-aos-delay="180"><img src="{% static 'main/images/own/studio-shoot-crew.jpg' %}" alt="Crew setting up lights for a studio shoot" style="object-position:50% 55%" loading="lazy"></figure>
+            <figure data-aos="fade-up" data-aos-delay="240"><img src="{% static 'main/images/own/camera-monitor.jpg' %}" alt="Camera and monitor rigged for a shoot" style="object-position:50% 40%" loading="lazy"></figure>
         </div>
 
-        <!-- Studio gallery: office, shoots and events -->
+        <!-- Studio gallery: sets, lights and cameras -->
         <div class="tm-sub" data-aos="fade-up">
-            <h3 class="font-display text-2xl md:text-3xl font-semibold text-ink">Studio <span class="gradient-text">gallery</span></h3>
-            <p class="text-ink-muted">Our office, our shoots and the moments in between.</p>
+            <h3 class="font-display text-2xl md:text-3xl font-semibold text-white">Studio <span class="gradient-text">gallery</span></h3>
+            <p class="text-white/65">Sets, lights and cameras from our shoots.</p>
         </div>
         <div class="tm-gal">
-            {% for g in gallery %}<figure><img src="{% static 'main/images/own/'|add:g.0 %}" alt="{{ g.1 }}" loading="lazy"><figcaption>{{ g.1 }}</figcaption></figure>{% endfor %}
-        </div>
-
-        <!-- BTS videos: short silent clips that play when on screen -->
-        <div class="tm-sub" data-aos="fade-up">
-            <h3 class="font-display text-2xl md:text-3xl font-semibold text-ink">Behind the scenes <span class="gradient-text">on video</span></h3>
-            <p class="text-ink-muted">Clips from real client shoots. Swipe for more.</p>
-        </div>
-        <div class="tm-vids">
-            {% for v in bts_videos %}<figure class="tm-vid"><video src="{% static 'main/videos/bts/'|add:v.0|add:'.mp4' %}" poster="{% static 'main/images/own/bts/'|add:v.0|add:'.jpg' %}" muted loop playsinline preload="none" aria-label="{{ v.1 }}"></video><figcaption>{{ v.1 }}</figcaption></figure>{% endfor %}
+            {% for g in gallery %}<figure><img src="{% static 'main/images/'|add:g.0 %}" alt="{{ g.1 }}" loading="lazy"><figcaption>{{ g.1 }}</figcaption></figure>{% endfor %}
         </div>
     </div>
 </section>
-<script>
-(function () {
-    var vids = document.querySelectorAll('.tm-vid video');
-    if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    var io = new IntersectionObserver(function (es) {
-        es.forEach(function (e) { if (e.isIntersecting) { e.target.play().catch(function () {}); } else { e.target.pause(); } });
-    }, { threshold: 0.5 });
-    vids.forEach(function (v) { io.observe(v); });
-})();
-</script>
 
 {% include 'main/br/_cta.html' with heading='Want to work with us?' text="Tell us about your project and we'll match you with the right people." button='Start Your Project' wa='Hi%20Trend%20Crafters%2C%20I%27d%20like%20to%20work%20with%20your%20team.' %}
 

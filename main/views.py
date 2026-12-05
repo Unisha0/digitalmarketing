@@ -74,9 +74,9 @@ def contact(request):
             message = request.POST.get('message', '').strip()
             service = request.POST.get('service', '').strip()[:60]
 
-            # Validation
-            if not all([name, email, message]):
-                messages.error(request, "Please fill in all required fields.")
+            # Validation: name, email, phone and message are all required
+            if not all([name, email, phone, message]):
+                messages.error(request, "Please fill in your name, email, phone number and message.")
                 return redirect('contact')
 
             # Email validation
@@ -86,12 +86,11 @@ def contact(request):
                 messages.error(request, "Please enter a valid email address.")
                 return redirect('contact')
 
-            # Phone validation (optional field)
-            if phone:
-                phone_pattern = re.compile(r'^\+?1?\d{9,15}$')
-                if not phone_pattern.match(phone):
-                    messages.error(request, "Please enter a valid phone number.")
-                    return redirect('contact')
+            # Phone validation: spaces, dashes and brackets are allowed while typing
+            phone = re.sub(r'[\s()\-]', '', phone)
+            if not re.fullmatch(r'\+?\d{9,15}', phone):
+                messages.error(request, "Please enter a valid phone number.")
+                return redirect('contact')
 
             # Message length validation
             if len(message) < 10:
@@ -304,39 +303,26 @@ def terms(request):
 # Members marked "team_only" appear on /team/ but not in the About or Work page line-ups.
 PUBLIC_MEMBERS = [m for m in TEAM_MEMBERS if not m.get("team_only")]
 
-# Team page "Inside our Kathmandu studio": photo gallery (files under static/main/images/own/)
-# and BTS clips (static/main/videos/bts/<name>.mp4 with a poster at images/own/bts/<name>.jpg).
+# Team page "Inside our Kathmandu studio" gallery: studio photos only (sets, lights, cameras).
+# Paths are under static/main/images/.
 STUDIO_GALLERY = [
-    ("studio-shoot-crew.jpg", "Crew lighting a studio shoot"),
-    ("podcast-set.jpg", "Recording a podcast set"),
-    ("ceo-cabin-saksham.jpg", "Saksham in the CEO cabin"),
-    ("kyc-stage.jpg", "On stage at KYC Youth Conclave"),
-    ("editing-room-2.jpg", "The editing room"),
-    ("camera-monitor.jpg", "Framing the shot"),
-    ("studio-set-wide.jpg", "Interview set in the studio"),
-    ("team-topdown.jpg", "Planning session"),
-    ("mediquest-shoot.jpg", "On set for MediQuest"),
-    ("bw-office-shoot.jpg", "Shooting in the office"),
-    ("studio-softbox.jpg", "Softbox and camera ready"),
-    ("food-shoot.jpg", "Food shoot"),
-    ("team-meeting-cafe.jpg", "Team meeting"),
-    ("presenter-shoot.jpg", "Presenter take"),
-    ("office-desk.jpg", "Our Tinkune office"),
-    ("gimbal-signing.jpg", "Gimbal shot for a client film"),
-    ("token-of-love.jpg", "Token of appreciation"),
-]
-BTS_VIDEOS = [
-    ("studio-set", "Studio interview set"),
-    ("mediquest-rig", "MediQuest shoot"),
-    ("podcast-set", "Podcast recording"),
-    ("studio-softbox", "Lighting a talent shoot"),
-    ("presenter", "Presenter walk-in"),
-    ("gimbal-signing", "Gimbal take"),
-    ("office-interview", "Office interview"),
-    ("lighting-setup", "Script and set-up"),
-    ("team-planning", "Planning the shoot"),
+    ("own/studio-set-wide.jpg", "Interview set in the studio"),
+    ("own/lighting-setup.jpg", "Lighting the set"),
+    ("own/podcast-bts.jpg", "Podcast set, lights on"),
+    ("own/studio-set-director.jpg", "Directing talent on set"),
+    ("own/monitor-closeup.jpg", "Checking the frame"),
+    ("work/bts-7.jpg", "Setting the key light"),
+    ("own/studio-softbox.jpg", "Softbox and camera ready"),
+    ("own/gimbal-camera-closeup.jpg", "Camera on the gimbal"),
+    ("own/camera-operator.jpg", "Camera operator at work"),
+    ("own/editing-room-2.jpg", "The editing suite"),
+    ("own/mediquest-rig.jpg", "Rigged for a client shoot"),
+    ("own/bw-office-shoot.jpg", "Shooting in the office"),
+    ("work/bts-1.jpg", "Camera and field monitor"),
+    ("own/presenter-shoot.jpg", "Presenter take"),
+    ("own/office-interview-shoot.jpg", "Office interview shoot"),
 ]
 
 
 def team(request):
-    return render(request, 'main/team.html', {'members': TEAM_MEMBERS, 'gallery': STUDIO_GALLERY, 'bts_videos': BTS_VIDEOS})
+    return render(request, 'main/team.html', {'members': TEAM_MEMBERS, 'gallery': STUDIO_GALLERY})
