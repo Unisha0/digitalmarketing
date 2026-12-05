@@ -40,7 +40,7 @@
             <p class="text-ink-muted max-w-md">Project management, marketing, social media, editing, design and development, all under one roof.</p>
         </div>
         {# Photos: set "photo" per person in views.py. Blank photos show an initial until then. #}
-        <div class="m-2col tm-crew grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="m-2col tm-crew grid sm:grid-cols-2 md:grid-cols-3 gap-6">
             {% for m in members %}
             <article class="tm-card group" data-aos="fade-up" data-aos-delay="{% widthratio forloop.counter0 1 60 %}">
                 <div class="tm-photo">
