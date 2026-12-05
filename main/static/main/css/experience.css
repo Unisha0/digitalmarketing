@@ -149,7 +149,7 @@ img.partner-logo-lg { height: 6.5rem !important; width: 100% !important; }
     main section .content-container > .text-center[class*="mb-"],
     main section .text-center.max-w-2xl.mx-auto { padding-left: .75rem; }
     .reel-card { flex-basis: 12.5rem; }
-    h1 { word-break: normal; overflow-wrap: anywhere; }
+    h1, .hero-title { word-break: normal; overflow-wrap: anywhere; }
 }
 @media (min-width: 768px) and (max-width: 1023px) {
     .content-container { padding-left: 1.75rem; padding-right: 1.75rem; }

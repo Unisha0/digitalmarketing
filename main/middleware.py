@@ -22,7 +22,7 @@ _DESC = re.compile(r'<meta name="description" content="(.*?)"', re.S)
 
 CRUMBS = {
     'about': 'About', 'services': 'Services', 'work': 'Our Work', 'contact': 'Contact', 'clients': 'Our Clients',
-    'team': 'Our Team', 'maintenance': 'Website Maintenance', 'photo_shoot': 'Photography',
+    'team': 'Our Team', 'maintenance': 'Website Maintenance', 'photography': 'Photography',
     'web-development': 'Web Development', 'web-app-development': 'Web App Development',
     'digital-marketing': 'Digital Marketing', 'brand-campaign': 'Branding & Campaigns', 'production': 'Production',
     'it-solutions': 'IT Solutions',

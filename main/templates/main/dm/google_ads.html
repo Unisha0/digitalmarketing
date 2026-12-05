@@ -12,8 +12,8 @@
     <div class="relative content-container">
         <div class="grid lg:grid-cols-2 gap-12 items-center">
             <div class="text-center lg:text-left" data-aos="fade-up">
-                <p class="inline-flex items-center gap-2 text-xs font-semibold tracking-wide uppercase text-blue-300 mb-4"><i class="fab fa-google"></i> Google Ads agency in Nepal</p>
-                <h1 class="font-display text-4xl sm:text-5xl xl:text-6xl font-semibold text-white leading-tight mb-5">Be there the moment <span class="gradient-text">customers search</span></h1>
+                <h1 class="inline-flex items-center gap-2 text-xs font-semibold tracking-wide uppercase text-blue-300 mb-4"><i class="fab fa-google"></i> Google Ads agency in Nepal</h1>
+                <p class="font-display text-4xl sm:text-5xl xl:text-6xl font-semibold text-white leading-tight mb-5 hero-title">Be there the moment <span class="gradient-text">customers search</span></p>
                 <p class="text-white/70 text-lg mb-8 max-w-xl mx-auto lg:mx-0">People on Google already know what they want. We build and manage Google Ads campaigns in Kathmandu and across Nepal that put your business in front of them at that moment, and track every enquiry back to the ad that produced it.</p>
                 <div class="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
                     <a href="{% url 'contact' %}" class="btn-logo">Get a Google Ads Plan <i class="fas fa-arrow-right text-sm"></i></a>
@@ -92,6 +92,8 @@
     </div>
 </section>
 
+
+{% include 'main/dm/_seo_block.html' %}
 
 {% include 'main/dm/_channels.html' %}
 
